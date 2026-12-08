@@ -28,7 +28,7 @@
 ### 불량제로: 제품 표면 결함 검사 MLOps 서비스
 `팀 프로젝트 · 팀장` `2026.11` · [ksdd2-mlops](https://github.com/1230seongjun/ksdd2-mlops)
 
-인프라·서버 배포, CI/CD, 모니터링을 맡았습니다.
+CI/CD, 서버 배포, 모니터링을 맡았습니다.
 
 - Public/Private 서브넷 분리 구조에서 점프 서버 접근 경로와 배포 전용 계정 구성
 - GitHub Actions + 셀프 호스티드 러너로 배포 자동화: 변경된 이미지만 커밋 SHA 태그로 NCR에 올리고, 헬스체크에 실패하면 이전 버전으로 자동 롤백
