@@ -11,7 +11,7 @@
 ## Projects
 
 ### 불량제로 2차: 폐쇄망 공장용 온프레미스 쿠버네티스 플랫폼
-`팀 프로젝트 · 5명 · 팀장` `2026.12` · 팀 내부 저장소 (비공개)
+`팀 프로젝트 · 5명` `2026.12` · [zerodefect](https://github.com/team-zerodefect/zerodefect)
 
 파드 네트워크 정책, 배포 전 검사, 알림 관리, 모니터링 이중화를 맡았습니다.
 
@@ -22,7 +22,7 @@
 - 장애를 일부러 내고 경보와 대응 흐름을 확인하는 stage 전용 장애 주입 콘솔
 
 ### 불량제로 1차: 표면 결함 검사 MLOps 서비스 (NHN Cloud)
-`팀 프로젝트 · 5명 · 팀장` `2026.11` · [ksdd2-mlops](https://github.com/1230seongjun/ksdd2-mlops)
+`팀 프로젝트 · 5명` `2026.11` · [zerodefect - phase1](https://github.com/team-zerodefect/zerodefect/tree/phase1)
 
 CI/CD, 서버 배포, 모니터링, DB 백업을 맡았습니다.
 
